@@ -1,0 +1,34 @@
+# Kredensial & environment variables
+.env
+*.pem
+*.key
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Byte-compiled / cache Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Database & data lokal
+data/*.db
+data/*.sqlite
+data/*.sqlite3
+data/raw/
+*.log
+logs/
+
+# OS & editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+data/*.csv
+!data/eval_dataset.csv
